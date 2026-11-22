@@ -2,6 +2,8 @@
 
 Free open data: every time the **Moon** (tropical and sidereal/Lahiri), **Venus, Mars and Mercury** entered a new zodiac sign between 1940 and 2030, in UTC and JST, as CSV and JSON.
 
+To read a full birth chart in both Western astrology and Jyotish, [start a paid analysis on the GenesisCore app](https://app.aether-core.org/en/paid/start?source=guide&utm_source=github&utm_medium=readme&utm_campaign=ingress-data-paid).
+
 | file | rows |
 |---|---|
 | `data/planet-sign-ingress-1940-2030.csv` / `.json` | 3,130 (Mercury 1,350 · Venus 1,153 · Mars 627) |
@@ -51,6 +53,8 @@ See [CITATION.cff](CITATION.cff). Data: [CC BY 4.0](https://creativecommons.org/
 
 ## 日本語
 月（西洋式・インド式ラヒリ）と金星・火星・水星が1940〜2030年に星座を移った日時を、UTCと日本時間でまとめた無料データです（CSV・JSON、CC BY 4.0）。
+
+出生図全体を西洋占星術とインド占星術の両方で読む場合は、[GenesisCoreの有料版入力](https://app.aether-core.org/ja/paid/start?source=guide&utm_source=github&utm_medium=readme&utm_campaign=ingress-data-paid)へ進めます。
 
 早見表と無料ツール（登録不要）：
 - 月星座：https://genesis-astro-guide-r2owtywexa-an.a.run.app/ja/guides/moon
