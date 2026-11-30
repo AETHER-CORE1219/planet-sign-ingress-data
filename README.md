@@ -81,7 +81,7 @@ Human-readable calendar: https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/
 
 ## New moons, full moons and eclipses 2026–2027
 `data/new-full-moons-2026-2027.csv` — every new and full moon in 2026 and 2027 (UTC and JST, minutes truncated) with the Moon's tropical sign and degree, flagged where a solar or lunar eclipse occurs. Astronomy Engine 2.1.19 (SearchMoonQuarter, SearchGlobalSolarEclipse, SearchLunarEclipse). Table page: https://aether-core1219.github.io/planet-sign-ingress-data/lunations-2026-2027.html
-Human-readable calendar: https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/guides/full-moon-new-moon （日本語: https://genesis-astro-guide-r2owtywexa-an.a.run.app/ja/guides/full-moon-new-moon）
+Human-readable calendar: https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/guides/full-moon-new-moon （日本語: <https://genesis-astro-guide-r2owtywexa-an.a.run.app/ja/guides/full-moon-new-moon>）
 
 ## Saturn sign ingresses 1935–2080 (sidereal and tropical)
 
