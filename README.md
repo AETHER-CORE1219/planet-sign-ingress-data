@@ -18,6 +18,7 @@ Browse the tables and free calculators (no signup):
 - Mars sign: https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/guides/mars
 - Mercury sign: https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/guides/mercury
 - Every planet in every sign (entries 1940–2030, next dates, links to each placement): https://aether-core1219.github.io/planet-sign-ingress-data/signs.html
+- Venus sign and Mars sign by birth year, 1940–2030 (date ranges): https://aether-core1219.github.io/planet-sign-ingress-data/venus-mars-by-birth-year.html
 - Ascendant (rising sign): https://genesis-astro-guide-r2owtywexa-an.a.run.app/en/tools/ascendant
   — calculation notes: https://aether-core1219.github.io/planet-sign-ingress-data/ascendant.html
 - Sade Sati (Moon sign table): https://aether-core1219.github.io/planet-sign-ingress-data/sade-sati-2000-2060.html
